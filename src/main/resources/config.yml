@@ -1,0 +1,210 @@
+# MilkyMoney - Ekonomi Ayarları
+# Para birimi simgesi
+currency-symbol: "₺"
+currency-name: "Lira"
+
+# Başlangıç bakiyesi
+starting-balance: 100.0
+
+# ==========================================
+# GÜNLÜK LİMİTLER
+# ==========================================
+daily-limits:
+  mob-killing: 500.0
+  mining: 800.0
+  fishing: 300.0
+  farming: 400.0
+
+# ==========================================
+# MOB ÖLDÜRME ÖDÜLLERİ
+# ==========================================
+mob-rewards:
+  # Doğal spawn ödülleri
+  natural:
+    ZOMBIE: 3.0
+    SKELETON: 4.0
+    CREEPER: 5.0
+    SPIDER: 3.0
+    CAVE_SPIDER: 4.0
+    ENDERMAN: 8.0
+    WITCH: 10.0
+    BLAZE: 12.0
+    WITHER_SKELETON: 15.0
+    PIGLIN_BRUTE: 12.0
+    HOGLIN: 8.0
+    PHANTOM: 6.0
+    DROWNED: 4.0
+    HUSK: 4.0
+    STRAY: 5.0
+    PILLAGER: 8.0
+    VINDICATOR: 12.0
+    EVOKER: 20.0
+    RAVAGER: 25.0
+    GUARDIAN: 6.0
+    ELDER_GUARDIAN: 50.0
+    SHULKER: 15.0
+    WARDEN: 100.0
+    ENDER_DRAGON: 500.0
+    WITHER: 300.0
+  # Spawner spawn ödülleri (çoğu 0)
+  spawner:
+    ZOMBIE: 0.0
+    SKELETON: 0.0
+    CREEPER: 0.0
+    SPIDER: 0.0
+    CAVE_SPIDER: 0.0
+    ENDERMAN: 2.0
+    WITCH: 2.0
+    BLAZE: 3.0
+    WITHER_SKELETON: 4.0
+    PIGLIN_BRUTE: 3.0
+
+# Mob anti-exploit ayarları
+mob-antiexploit:
+  # Aynı mob tipinden hızlı öldürme (saniye)
+  cooldown-window: 2
+  # Cooldown penceresi içinde diminishing returns
+  diminishing-thresholds:
+    full-reward: 5        # İlk 5: %100
+    reduced-75: 10        # 6-10: %75
+    reduced-50: 20        # 11-20: %50
+    # 20+: %25
+
+# ==========================================
+# MADENCİLİK ÖDÜLLERİ
+# ==========================================
+mining-rewards:
+  COAL_ORE: 0.5
+  DEEPSLATE_COAL_ORE: 0.55
+  COPPER_ORE: 1.0
+  DEEPSLATE_COPPER_ORE: 1.1
+  IRON_ORE: 3.0
+  DEEPSLATE_IRON_ORE: 3.3
+  GOLD_ORE: 5.0
+  DEEPSLATE_GOLD_ORE: 5.5
+  NETHER_GOLD_ORE: 2.0
+  REDSTONE_ORE: 4.0
+  DEEPSLATE_REDSTONE_ORE: 4.4
+  LAPIS_ORE: 6.0
+  DEEPSLATE_LAPIS_ORE: 6.6
+  DIAMOND_ORE: 25.0
+  DEEPSLATE_DIAMOND_ORE: 27.5
+  EMERALD_ORE: 30.0
+  DEEPSLATE_EMERALD_ORE: 33.0
+  NETHER_QUARTZ_ORE: 1.5
+  ANCIENT_DEBRIS: 50.0
+
+# Madencilik anti-exploit ayarları
+mining-antiexploit:
+  # Silk touch ile kırılan ore ödül alır mı?
+  silk-touch-reward: false
+  # Chunk başı ore limiti
+  chunk-ore-limits:
+    full-reward: 50       # İlk 50: %100
+    reduced-50: 100       # 51-100: %50
+    # 100+: %25
+  # Saatlik soft limit
+  hourly-soft-limit: 150.0
+  # Dakikalık soft limit
+  minute-soft-limit: 30.0
+
+# ==========================================
+# BALIKÇILIK ÖDÜLLERİ
+# ==========================================
+fishing-rewards:
+  COD: 1.0
+  SALMON: 2.0
+  TROPICAL_FISH: 3.0
+  PUFFERFISH: 5.0
+  # Treasure items
+  ENCHANTED_BOOK: 30.0
+  NAME_TAG: 25.0
+  SADDLE: 20.0
+  BOW: 10.0
+  FISHING_ROD: 10.0
+  NAUTILUS_SHELL: 15.0
+  # Junk items - ödül yok
+  LILY_PAD: 0.0
+  BOWL: 0.0
+  LEATHER: 0.0
+  LEATHER_BOOTS: 0.0
+  ROTTEN_FLESH: 0.0
+  STICK: 0.0
+  STRING: 0.0
+  POTION: 0.0
+  BONE: 0.0
+  INK_SAC: 0.0
+  TRIPWIRE_HOOK: 0.0
+
+# Balıkçılık anti-exploit ayarları
+fishing-antiexploit:
+  # AFK tespit: Son X saniyede hareket kontrolü
+  movement-check-seconds: 30
+  # Aynı noktadan tutma limiti (3 blok yarıçap)
+  same-location-limit: 8
+  # Timing düzenlilik kontrolü (standart sapma eşiği)
+  timing-std-threshold: 2.0
+  # Saatlik limit
+  hourly-limit: 80.0
+
+# ==========================================
+# ÇİFTÇİLİK ÖDÜLLERİ
+# ==========================================
+farming-rewards:
+  WHEAT: 0.3
+  CARROTS: 0.4
+  POTATOES: 0.4
+  BEETROOTS: 0.5
+  NETHER_WART: 1.0
+  MELON: 0.2
+  PUMPKIN: 0.3
+  SUGAR_CANE: 0.1
+  COCOA: 0.6
+  SWEET_BERRIES: 0.3
+  CACTUS: 0.1
+
+# Çiftçilik anti-exploit ayarları
+farming-antiexploit:
+  # Azalan getiri eşikleri (crop tipi başına)
+  diminishing-thresholds:
+    full-reward: 100      # İlk 100: %100
+    reduced-50: 500       # 101-500: %50
+    # 500+: %20
+  # Dakikalık soft limit
+  minute-soft-limit: 20.0
+
+# ==========================================
+# AFK TESPİT AYARLARI
+# ==========================================
+afk-detection:
+  # Hareket kontrolü süresi (saniye)
+  check-interval: 60
+  # Minimum hareket mesafesi (blok)
+  min-movement: 3.0
+  # Sadece kafa döndürme → %50 azaltma
+  head-only-multiplier: 0.5
+
+# ==========================================
+# PARA HARCAMA (MONEY SINKS)
+# ==========================================
+money-sinks:
+  # Ölüm cezası
+  death-penalty-percent: 2.0
+  death-penalty-max: 100.0
+  # Transfer vergisi
+  transfer-tax-percent: 1.0
+  transfer-tax-min: 1.0
+
+# ==========================================
+# MESAJLAR
+# ==========================================
+messages:
+  prefix: "&6[MilkyMoney] &r"
+  balance: "&aBakiyen: &e%amount%%symbol%"
+  earned: "&a+%amount%%symbol% &7(%source%)"
+  daily-limit: "&cGünlük %category% ödül limitine ulaştın!"
+  afk-warning: "&cAFK tespit edildi - ödül verilmedi!"
+  transfer-sent: "&a%amount%%symbol% gönderildi → &e%player%"
+  transfer-received: "&a%amount%%symbol% alındı ← &e%player%"
+  not-enough-money: "&cYeterli paran yok!"
+  spawner-mob: "&7Spawner mobu - düşük ödül"

@@ -1,0 +1,32 @@
+name: MilkyMoney
+version: '1.0.0'
+main: com.kasarlar.milkymoney.MilkyMoney
+api-version: '1.21'
+description: Dengeli ekonomi sistemi - Anti-exploit korumalı
+authors:
+  - KasarlarClan
+commands:
+  para:
+    description: Para komutları
+    usage: /para [gonder|top|istatistik]
+    aliases: [money, bakiye]
+  ecoadmin:
+    description: Ekonomi admin komutları
+    usage: /ecoadmin [set|give|take|reset] <oyuncu> [miktar]
+    permission: milkymoney.admin
+permissions:
+  milkymoney.balance:
+    description: Bakiye görme
+    default: true
+  milkymoney.pay:
+    description: Para transfer
+    default: true
+  milkymoney.top:
+    description: Leaderboard görme
+    default: true
+  milkymoney.stats:
+    description: İstatistik görme
+    default: true
+  milkymoney.admin:
+    description: Admin ekonomi komutları
+    default: op
